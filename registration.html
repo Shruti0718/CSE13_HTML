@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+</head>
+<body>
+    <h1 align="center">Student Registration Form</h1>
+    <hr>
+    <form action="#" method="#" align="left">
+        <div>
+        <label for="Full Name">Full Name :</label>
+        
+        <input type="text" name="Full name" placeholder="Enter your full name" required id="Full name">
+        </div>
+        <br><br>
+        <div>
+        <label for="E-mail">E-mail :</label>
+        <input type="email" name="E-mail" placeholder="Enter your e-mail" required id="E-mail" >
+        </div>
+        <br><br>
+        <div>
+        <label for="Password">Password:</label>
+        <input type="password" name="Password" id="Password" placeholder="Enter your password" required>
+        </div>
+        <br><br>
+        <div>
+        <label for="Gender">Gender :</label>
+        <input type="radio" name="Gender" id="Female" >Female
+        <input type="radio" name="Gender" id="Male" >Male
+        <input type="radio" name="Gender" id="Other" >Other
+        </div>
+        <br><br>
+        <div>
+            <label for="Course">Course:</label>
+            <select name="Course" id="Course" required>
+                <option value="" disabled selected>--Select Course--</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="ME">ME</option>
+            </select>
+        </div>
+        <br><br>
+        <div>
+            <label for="contact">Contact No:</label>
+            <input type="number" id="contact" name="contact" placeholder="Enter phone number">
+        </div>
+        <br><br>
+        <div>
+            <label for="Address">Address:</label>
+            <br>
+            <textarea id="Address" name="Address" rows="4" cols="45" placeholder="Enter your address"></textarea>
+        </div>
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+        <hr>
+        <p align="center">&copy; 2025 Student Registration Portal</p>
+    
+      
+</body>
+</html>
